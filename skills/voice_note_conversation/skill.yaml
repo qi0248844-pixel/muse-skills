@@ -1,0 +1,5 @@
+name: "voice_note_conversation"
+title: "Run a Voice Note Conversation and Choose a Voice"
+description: "Talk with the user by voice notes when live voice conversation is unavailable, and choose a language matched speaking voice from short samples. Use when the user asks to call or talk with Muse, asks to change the voice, or wants replies by voice."
+category: "Communication"
+include_in_prompt: true
