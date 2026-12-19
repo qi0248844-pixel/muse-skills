@@ -1,0 +1,23 @@
+name: third_party_tool_audit
+title: Audit a Third-Party Tool or Tutorial Before Use
+description: Statically audit a third-party client, repository, skill collection or access tutorial for credential, network and account risks before any login, install or run, and report what the audit can and cannot prove. Use when the user brings a tool, repo or tutorial that would touch their accounts, credentials or devices.
+category: Privacy
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-79c66187-82aa-1c05-42af-26b046b014da
+  - message:333b0fce-22e7-436f-be7d-d7ae719444f0
+  - message:assistant-msg-01a28b1c-cf92-727c-ba2f-f62a537ca455
+  - message:a68647aa-4d78-4692-8535-9bb301760203
+  - message:assistant-msg-01a28b21-f4ac-7d08-897a-6831628d36a4
+  - message:assistant-msg-01a289a6-96d4-786c-9057-3a53029bcb4e
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, every third-party tool, repository or tutorial the user brings receives a static audit with no account logged in and no code run before any trial, release builds are checked against public source, and no main account is ever logged into an unaudited client, against the baseline of 3 brought items audited without a login in the 2026-12-18 evidence window.
+    window_days: 21
+  needs_review: false
+  rationale: The user brought three third-party items in one day and each needed the same audit first discipline. A social tutorial for direct account access relied on an unnamed proxy site and shared registration codes, and the audit separated the credential theft risk, the revocable shared code risk and the region bypass conflict before refusing to try it as written (message:assistant-msg-79c66187-82aa-1c05-42af-26b046b014da), after which the user dropped it (message:333b0fce-22e7-436f-be7d-d7ae719444f0). A multi account client repository was assessed from its homepage without downloading or logging in (message:assistant-msg-01a28b1c-cf92-727c-ba2f-f62a537ca455), the user set the audit boundary as source review with no account login (message:a68647aa-4d78-4692-8535-9bb301760203), and the static audit found the decisive fact that downloadable builds inject a closed source module at build time, so public source could not clear the shipped binary (message:assistant-msg-01a28b21-f4ac-7d08-897a-6831628d36a4). A skill repository arrived with a truncated link, and the response required the full link, a read-only structure review and a candidate list before any installation (message:assistant-msg-01a289a6-96d4-786c-9057-3a53029bcb4e). No shipped skill covers auditing third-party tools or tutorials, so this skill codifies the static audit checklist, the build against source check, the tutorial risk separation and the trial boundaries the three cases established.
+  review_after: 2027-01-09T07:00:00+08:00
+  reviewed_at: 2026-12-19T07:00:00+08:00

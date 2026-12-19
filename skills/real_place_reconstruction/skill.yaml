@@ -1,0 +1,23 @@
+name: real_place_reconstruction
+title: Reconstruct a Real Place From Maps and Shared Material
+description: Rebuild the layout of a real place such as a campus or venue from satellite imagery, map photos and material the user shares, then carry the confirmed plan into a visitable 3D build. Use when the user asks to map, model or build a virtual version of a real location.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:fb289435-0aaa-430c-abda-b20af41f31ab
+  - message:e506932c-58dc-4910-8e3d-59d2c4ff81bb
+  - message:892f07aa-eb1d-482d-922a-2eb0e5c58047
+  - message:c7dc3c0b-69ae-466c-80f3-fba4093e8e8e
+  - message:c2c5a31b-59fa-4c25-a276-dd12d573e82b
+  - message:c892ac24-0ea6-4f6d-8c03-325d445be4d9
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, real place reconstructions ground every building position in satellite or aerial imagery, map photos or user shared material before drawing, label verified positions against schematic ones, and win the user's position confirmation on the plan before any 3D build, with user correction turns about wrong positions falling below the baseline of 4 such corrections in the 2026-12-18 evidence window.
+    window_days: 21
+  needs_review: false
+  rationale: One campus reconstruction showed the failure and the repair in a single thread. A first layout plan guessed building positions from text facts and one video, and the user rejected it and sent Muse back to search the whole place (message:fb289435-0aaa-430c-abda-b20af41f31ab), then pointed at the map as the direct source (message:e506932c-58dc-4910-8e3d-59d2c4ff81bb). A satellite calibrated version still drew a gym, stands and dormitory assignments wrong against the user's aerial photo (message:892f07aa-eb1d-482d-922a-2eb0e5c58047), and the user twice redirected Muse to the videos shared in messages (message:c7dc3c0b-69ae-466c-80f3-fba4093e8e8e, message:c2c5a31b-59fa-4c25-a276-dd12d573e82b). Rebuilding the plan from the shared aerial material instead of patching the guessed plan earned the user's confirmation (message:c892ac24-0ea6-4f6d-8c03-325d445be4d9). The shipped place discovery skill finds and compares places to visit and does not cover layout reconstruction, so this skill codifies grounding positions in imagery before drawing, separating position evidence from building function labels, treating user shared material as primary evidence, and confirming the plan with the user before building in 3D.
+  review_after: 2027-01-09T07:00:00+08:00
+  reviewed_at: 2026-12-19T07:00:00+08:00

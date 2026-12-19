@@ -1,0 +1,34 @@
+name: account_eligibility_verification
+title: Diagnose Account Eligibility, Region and Code Blocks
+description: Diagnose why an account-gated offer, verification, registration, region or platform access check is blocked, register and harden new accounts, and sequence the fixes in dependency order. Use when a service shows ineligible, verification required, a code that never arrives, a region refusal or a similar block with no clear reason.
+category: Privacy
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-01a27af9-ce9d-74af-ac83-112fda4d987d
+  - message:assistant-msg-01a27afd-9c16-7581-ac7e-f2015425ea04
+  - message:f5064de9-76a8-40d5-882e-ad42c139af26
+  - message:1861e752-6182-456a-ba05-93375abed2bc
+  - subagent-progress:01a27afa-d01f-7923-b762-524d64219fca:completion:a95cb9aa-334d-49a1-8203-14eb2805afa5
+  - subagent-progress:01a27afa-d01f-7923-b762-524d64219fca:completion:5db608c6-2b33-4107-b63b-a055fe3c980b
+  - message:assistant-msg-01a28316-eb6c-7f22-a167-0025caad5a5f
+  - message:assistant-msg-d5bd0fa9-d9c7-ebc0-13d8-e314fa03f6da
+  - message:assistant-msg-01a28388-65ef-784e-bcac-ec34a04e5d09
+  - message:assistant-msg-01a28389-0383-7522-988b-0d875d96375a
+  - message:75ea5e4e-06d6-4c74-be20-9f0c4aed5004
+  - message:98e210fd-74d6-41ac-a056-5b843acde553
+  - message:cc86b018-1b9e-4245-9538-091d3dbdfd54
+  - message:1d12cc33-650b-4cec-b717-1161b503fcdf
+  - message:assistant-msg-01a2899f-404b-7bba-b75e-0e879e5b2a62
+  - message:assistant-msg-58ca3527-124a-c017-cda9-d2be0a99da07
+  - message:35d35496-e7d1-4601-bcbf-8a653740c823
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, account eligibility work checks whether account identity fields match the user's documents before sequencing any verification step, switches route after the first browser takeover that returns unchanged, verifies code channel and bypass claims against provider documentation before recommending them, verifies the platform button before sending a download link, settles the actual residence country before drafting any region appeal, and reads back the submitted username and native password state after a new registration, with self corrections of earlier account advice falling below the baseline of 1 account field correction plus 2 unchanged takeover returns in the 2026-12-15 to 2026-12-16 window, 4 corrected code delivery claims in the 2026-12-17 window, and 1 wrong platform download link plus 1 appeal drafted toward an inferred country plus 1 substituted username plus 1 password error confusion in the 2026-12-18 window.
+    window_days: 21
+  needs_review: false
+  rationale: Four account workflows justify this skill. In an offer eligibility workflow, Muse spoke of the user's birth year from an account birthday field (message:assistant-msg-01a27af9-ce9d-74af-ac83-112fda4d987d, message:assistant-msg-01a27afd-9c16-7581-ac7e-f2015425ea04) and the user corrected that the registration age was made up (message:f5064de9-76a8-40d5-882e-ad42c139af26), a student ID card was offered before the steps that gate the document step (message:1861e752-6182-456a-ba05-93375abed2bc), and two browser takeovers returned unchanged before a direct official link moved the work forward (subagent-progress:01a27afa-d01f-7923-b762-524d64219fca:completion:a95cb9aa-334d-49a1-8203-14eb2805afa5, subagent-progress:01a27afa-d01f-7923-b762-524d64219fca:completion:5db608c6-2b33-4107-b63b-a055fe3c980b). In a phone code registration workflow, four pieces of advice had to be corrected the same day, covering a network change presented as a way around a server issued SMS fee page (message:assistant-msg-01a28316-eb6c-7f22-a167-0025caad5a5f, message:assistant-msg-d5bd0fa9-d9c7-ebc0-13d8-e314fa03f6da), a voice call code put first before its eligibility for a brand new registration was checked (message:assistant-msg-01a28388-65ef-784e-bcac-ec34a04e5d09) and an overseas SIM described as needing no real name registration before its document requirements were verified (message:assistant-msg-01a28389-0383-7522-988b-0d875d96375a), while codes arrived on neither user number (message:75ea5e4e-06d6-4c74-be20-9f0c4aed5004). In a platform region workflow, the user spotted that a download page carried only another platform button (message:98e210fd-74d6-41ac-a056-5b843acde553), supplied the differential fact that another account signs in on the same computer while theirs cannot (message:cc86b018-1b9e-4245-9538-091d3dbdfd54), and corrected an appeal drafted toward the inferred primary location country by stating they do not live there (message:1d12cc33-650b-4cec-b717-1161b503fcdf, message:assistant-msg-01a2899f-404b-7bba-b75e-0e879e5b2a62). In an OAuth registration workflow, the submitted username came out different from the chosen one (message:assistant-msg-58ca3527-124a-c017-cda9-d2be0a99da07) and the user then hit a password error because the OAuth created account had no native password yet (message:35d35496-e7d1-4601-bcbf-8a653740c823). No shipped skill covers account eligibility, code delivery, region access or registration hardening diagnosis. The skill treats account fields and location signals as records to confirm rather than facts, sequences corrections before verification and documents last, verifies bypass and code channel claims against provider documentation, runs a differential account test before reinstall advice, settles actual residence before any appeal, and reads back submitted handles and password state after registration.
+  review_after: 2027-01-09T07:00:00+08:00
+  reviewed_at: 2026-12-19T07:00:00+08:00

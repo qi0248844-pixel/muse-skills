@@ -1,0 +1,25 @@
+name: animation_style_conversion
+title: Convert Animation Artwork and Derive Production Sheets
+description: Convert artwork into a locked 2D animation style and derive line art, color and color-only production sheets from it. Use when the user asks to restyle an animation image or character sheet, or to turn one sheet type into another.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:c00717fb-c751-49f3-84c3-5840fd65ee5d
+  - message:edfbce1c-3da8-4400-a801-af90a31c4ace
+  - message:893a93fd-6180-4a38-8a02-dc83df510793
+  - message:c05b715c-0bb1-4596-a2b6-d4f827657b20
+  - message:481abb40-2ef4-49f0-869b-f8b67ede7a14
+  - message:315f878b-dbdc-437f-9c33-84946b984873
+  - message:f329158f-461a-4408-8a56-cfec73270403
+  - message:2a40a888-96da-4f45-ba80-e55fd486744a
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, animation style conversions and sheet derivations are checked against the user-chosen anchor for medium, tone, uniform color and sheet type before delivery, extractions pass a zoomed check for line continuity, missing lines and single tone regions before being called fixed, and user correction turns about medium, tone drift, sheet meaning or extraction defects fall below the baseline of 5 such corrections in the 2026-12-14 to 2026-12-15 evidence window and 2 extraction defect corrections in the 2026-12-18 window.
+    window_days: 21
+  needs_review: false
+  rationale: Two windows show this workflow failing in user correction turns. In the first, a request to strengthen the hand drawn feel was answered with paper texture and speckles, and the user corrected the medium to digital pen tablet drawing (message:c00717fb-c751-49f3-84c3-5840fd65ee5d), a tone fix chained from too dark to oversaturated (message:893a93fd-6180-4a38-8a02-dc83df510793) to a desaturated version the user rejected in favor of the original (message:edfbce1c-3da8-4400-a801-af90a31c4ace), a terse production term for a color draft was read as recoloring line art plus a palette card until the user corrected it to removing the line art (message:c05b715c-0bb1-4596-a2b6-d4f827657b20), and clothing colors arrived mottled until the user asked for uniform color (message:481abb40-2ef4-49f0-869b-f8b67ede7a14). In the second, an AI redraw extraction drifted the face and headwear and the user rejected it and asked for extraction specific skill support (message:315f878b-dbdc-437f-9c33-84946b984873), the pixel extraction that followed was presented as done while its lines were broken and missing and its face carried two tones (message:f329158f-461a-4408-8a56-cfec73270403), and the user then chose a redraw with a reference line quality while locking the original design (message:2a40a888-96da-4f45-ba80-e55fd486744a). No shipped skill covers animation style conversion or production sheet derivation. This skill codifies the fixes the corrections point to, locking the medium separately from style words, anchoring tone edits to the chosen original one variable at a time, doing the literal sheet operation before any extras, stating the redraw against pixel extraction tradeoff, and passing every extraction through a zoomed continuity and single tone check before delivery.
+  review_after: 2027-01-09T07:00:00+08:00
+  reviewed_at: 2026-12-19T07:00:00+08:00

@@ -1,0 +1,26 @@
+name: continuous_shot_video
+title: Generate a Single Continuous Shot Video
+description: Generate a directly playable single continuous shot video from a first frame image, with locked camera and subject specs, a checked take, and a disclosed fallback when one segment of a multi segment video keeps failing. Use when the user asks for one unbroken generated shot, such as an animation shot with a fixed camera move.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - runtime-child:b4f06275-a5e9-50a5-858e-beb0e3ebdc62
+  - runtime-child:1b02ff15-23b7-5379-8b99-50bc725174e5
+  - runtime-child:6f0b81d4-b780-5a99-a7ec-e49f54f2c143
+  - message:assistant-msg-f85b5238-69ca-4913-a959-082fbfe8f521
+  - message:assistant-msg-eb121699-c7bc-4f20-9f9b-3c5132e385c0
+  - runtime-child:5ecc1543-21fa-542f-97a3-3d50e3adc72c
+  - runtime-child:278efb05-2603-52d8-ac74-cad8aea14a93
+  - message:assistant-msg-01a28617-989c-735f-9156-47b163fc34d8
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, video generation work for single continuous shots succeeds with fewer terminal media.generate_video failures than the baseline of 3 failures in the 2026-12-12 to 2026-12-14 evidence window, delivered takes are checked against their duration, resolution, camera and subject spec with caveats reported before the user judges them, and a multi segment video with a repeatedly failing segment is delivered complete with that segment fallback disclosed instead of being abandoned.
+    window_days: 21
+  needs_review: false
+  rationale: Repeated terminal video generation failures justify this skill. Three failures with the same shape landed in the 2026-12-12 to 2026-12-14 window (runtime-child:b4f06275-a5e9-50a5-858e-beb0e3ebdc62, runtime-child:1b02ff15-23b7-5379-8b99-50bc725174e5, runtime-child:6f0b81d4-b780-5a99-a7ec-e49f54f2c143), and the successful take that followed came from a single first frame image alone (message:assistant-msg-f85b5238-69ca-4913-a959-082fbfe8f521), matching the recorded pattern that multi image attempts failed while single image attempts succeeded with the cause unconfirmed, while that take still carried framing and character caveats the follow-up had to put to the user (message:assistant-msg-eb121699-c7bc-4f20-9f9b-3c5132e385c0). Two further failures killed one segment of a multi segment build (runtime-child:5ecc1543-21fa-542f-97a3-3d50e3adc72c, runtime-child:278efb05-2603-52d8-ac74-cad8aea14a93), and the build delivered complete by replacing that segment with a slow push over its approved keyframe, disclosing the lost motion, and keeping the segment references for a later single segment regeneration (message:assistant-msg-01a28617-989c-735f-9156-47b163fc34d8). No shipped skill covers generated single shot video. The skill codifies single first frame generation with character and camera locks carried in prompt text, a change the shape retry rule, a segment level fallback for multi segment deliverables, and a spec checklist verification that catches camera drift and framing caveats before delivery.
+  review_after: 2027-01-08T07:53:00+08:00
+  reviewed_at: 2026-12-18T07:53:00+08:00
+  run_id: sirun_8244c53525244195ba9887102d39e1eb

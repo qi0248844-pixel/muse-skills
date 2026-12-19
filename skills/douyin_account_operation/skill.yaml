@@ -1,0 +1,28 @@
+name: douyin_account_operation
+title: Operate a Douyin Account in the Browser
+description: Run a user-delegated Douyin account through the web browser, from trend research and generated works to approved publishing, comment and message replies, and metrics reporting. Use when the user asks Muse to browse, post on or manage a Douyin account.
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-44dd22d9-1277-eceb-fdfa-a3c2b7118b99
+  - message:e3165439-7b9f-483f-8cf7-13c8c05fc764
+  - message:assistant-msg-01a28603-fe28-74d1-aa30-f5a15549c64f
+  - message:assistant-msg-ccc3625d-19fe-f4cd-175f-d49f957dd164
+  - message:assistant-msg-4d419c8a-6e09-fa69-ea65-fa196d50b9e1
+  - message:assistant-msg-2de8abaa-85fe-1c73-eae1-6e14baee22e0
+  - message:assistant-msg-daa86634-5c9b-ae8a-29e7-84bbab07783b
+  - message:assistant-msg-82e86144-c61e-46f5-b2e1-bebec638af9f
+  - message:8a108ab4-8f21-455f-ba8c-1c48c83d82dc
+  - message:cd4a9a29-7e1d-4c13-8089-3e39ad1c23c8
+  - message:ae9594e9-4a20-42a0-8d9c-223dd4b66b66
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, Douyin work cross-checks login state on the profile and in the publishing browser before asking the user to rescan, runs a read-only preflight before scheduled publishes, publishes only the exact video and title the user approved and verifies each work state after submission, and false login expiry alarms fall below the baseline of 2 false alarms plus 1 stalled scan login plus 1 SMS blocked engagement comment cancelled for near zero traffic in the 2026-12-17 to 2026-12-18 evidence window.
+    window_days: 21
+  needs_review: false
+  rationale: One delegated Douyin account ran end to end across two windows and showed both the working method and its failure points. A read-only browser test mapped the login wall before any account work (message:assistant-msg-44dd22d9-1277-eceb-fdfa-a3c2b7118b99), a QR scan login stalled on an identity verification step the user had not been told to expect (message:e3165439-7b9f-483f-8cf7-13c8c05fc764), trend and character research produced a recommendation the user accepted (message:assistant-msg-ccc3625d-19fe-f4cd-175f-d49f957dd164), and a login expiry alarm raised from an incompletely loaded page had to be corrected minutes later (message:assistant-msg-4d419c8a-6e09-fa69-ea65-fa196d50b9e1, message:assistant-msg-2de8abaa-85fe-1c73-eae1-6e14baee22e0). A second false alarm followed even after a stabilized reload showed a login dialog, and a browser cross-check reversed it again (message:assistant-msg-daa86634-5c9b-ae8a-29e7-84bbab07783b, message:assistant-msg-82e86144-c61e-46f5-b2e1-bebec638af9f), which showed that one page state cannot settle the question. The user kept an original comment wording over a flagged schedule mismatch (message:8a108ab4-8f21-455f-ba8c-1c48c83d82dc), then cancelled that SMS blocked vote comment for near zero traffic and redirected Muse to study the shared videos (message:cd4a9a29-7e1d-4c13-8089-3e39ad1c23c8, message:ae9594e9-4a20-42a0-8d9c-223dd4b66b66). The user also retired a character from Douyin content mid operation and Muse carried the change into research and profile work without touching its own avatar (message:assistant-msg-01a28603-fe28-74d1-aa30-f5a15549c64f). No connector exists for Douyin and the shipped social publishing skill covers copy and approval without the Douyin web routes, login checks, creator center behavior or the research to publish to reply loop, so this skill codifies that browser operation method, including cross-surface login checks, publish preflight, topic limits, best effort comments under SMS gates, and aggregate study of user shares.
+  review_after: 2027-01-09T07:00:00+08:00
+  reviewed_at: 2026-12-19T07:00:00+08:00

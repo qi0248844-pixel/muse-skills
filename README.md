@@ -1,1 +1,22 @@
 # muse-skills
+
+张齐的 Muse 个人技能库。做任务前先在这里找现成的技能和方法，找不到再新建；新建或改进的技能沉淀回这里。
+
+## 技能索引
+
+| 技能 | 用途 |
+|---|---|
+| [account_eligibility_verification](skills/account_eligibility_verification/SKILL.md) | 账号资格/验证/地区拦截的诊断与修复顺序（Gemini、Claude、Telegram 等） |
+| [animation_style_conversion](skills/animation_style_conversion/SKILL.md) | 把美术图转成锁定的 2D 动画风格，派生线稿/色稿/提色稿 |
+| [continuous_shot_video](skills/continuous_shot_video/SKILL.md) | 由首帧生成单镜头连续视频（锁定机位与主体规格、验收、降级方案） |
+| [douyin_account_operation](skills/douyin_account_operation/SKILL.md) | 运营抖音账号：趋势研究、生成作品、经批准发布、回复与数据汇报 |
+| [line_color_extraction](skills/line_color_extraction/SKILL.md) | 像素级提线稿/提色稿（v20 调色板量化法，含脚本） |
+| [makefun](skills/makefun/SKILL.md) | make.fun agent 操作参考（官方 skill 存档，使用前做安全检查） |
+| [real_place_reconstruction](skills/real_place_reconstruction/SKILL.md) | 从卫星图/航拍/视频重建真实地点布局并做成可漫游 3D |
+| [third_party_tool_audit](skills/third_party_tool_audit/SKILL.md) | 第三方工具/仓库/教程的静态安全审计（登录或运行之前） |
+
+## 使用约定
+
+- 新任务开始时，先按关键词检索本仓库的技能索引和 SKILL.md，有现成的就按它做。
+- 技能内容以仓库版本为准；本地 `~/workspace/custom-skills/` 是工作副本，改动后同步回仓库。
+- 仓库不存放任何密钥、令牌、账号凭据或个人信息。
