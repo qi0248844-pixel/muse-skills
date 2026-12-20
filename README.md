@@ -15,6 +15,7 @@
 | [real_place_reconstruction](skills/real_place_reconstruction/SKILL.md) | 从卫星图/航拍/视频重建真实地点布局并做成可漫游 3D |
 | [third_party_tool_audit](skills/third_party_tool_audit/SKILL.md) | 第三方工具/仓库/教程的静态安全审计（登录或运行之前） |
 | [voice_note_conversation](skills/voice_note_conversation/SKILL.md) | 实时语音不可用时用语音条对话，并用短样音选定语言匹配的声音 |
+| [nuwa_skill](skills/nuwa_skill/SKILL.md) | 女娲：蒸馏任何人的思维方式生成人物视角技能（第三方 alchaincyf/nuwa-skill，MIT，2026-12-20 审计通过安装） |
 
 ## 使用约定
 
