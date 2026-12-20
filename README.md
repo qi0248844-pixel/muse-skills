@@ -17,6 +17,7 @@
 | [voice_note_conversation](skills/voice_note_conversation/SKILL.md) | 实时语音不可用时用语音条对话，并用短样音选定语言匹配的声音 |
 | [nuwa_skill](skills/nuwa_skill/SKILL.md) | 女娲：蒸馏任何人的思维方式生成人物视角技能（第三方 alchaincyf/nuwa-skill，MIT，2026-12-20 审计通过安装） |
 | [last30days](skills/last30days/SKILL.md) | Last30Days：近30天多源调研（第三方 mvanhorn/last30days-skill v5.1.0，MIT，2026-12-20 审计后按零配置免费源安装） |
+| [voice-clone-tts](skills/voice-clone-tts/SKILL.md) | 声音克隆 TTS：3–10 秒参考音频克隆音色朗读任意文本（第三方 x-half/voice-clone-tts，VoxCPM2 公开演示，2026-12-21 审计后经用户确认安装；参考音频会上传公开演示服务） |
 
 ## 使用约定
 
