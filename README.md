@@ -18,6 +18,11 @@
 | [nuwa_skill](skills/nuwa_skill/SKILL.md) | 女娲：蒸馏任何人的思维方式生成人物视角技能（第三方 alchaincyf/nuwa-skill，MIT，2026-12-20 审计通过安装） |
 | [last30days](skills/last30days/SKILL.md) | Last30Days：近30天多源调研（第三方 mvanhorn/last30days-skill v5.1.0，MIT，2026-12-20 审计后按零配置免费源安装） |
 | [voice-clone-tts](skills/voice-clone-tts/SKILL.md) | 声音克隆 TTS：3–10 秒参考音频克隆音色朗读任意文本（第三方 x-half/voice-clone-tts，VoxCPM2 公开演示，2026-12-21 审计后经用户确认安装；参考音频会上传公开演示服务） |
+| [muse-active-learning](skills/muse-active-learning/SKILL.md) | 主动学习：任务卡壳时先查记忆、再检索新方法、确认后沉淀（第三方 shuo4476-ship-it/muse-active-learning，2026-12-21 静态审计后安装） |
+| [better-ui](skills/better-ui/SKILL.md) | UI 细节打磨：圆角/光学对齐/阴影/图标状态的精确数值规范（第三方 jakubkrehel/skills，2026-12-21 静态审计后安装） |
+| [muse-video-prompt-skill](skills/muse-video-prompt-skill/SKILL.md) | 内置视频实战闭环：六段式提示词→生成→分段拼接→抽帧验证（第三方 masonmosen/muse-video-prompt-skill，MIT，2026-12-21 静态审计后安装） |
+| [muse-animated-short-film](skills/muse-animated-short-film/SKILL.md) | 动画短片八阶段流水线：角色表→故事圣经→关键帧→逐段生成→配音→成片（第三方 sonlovinbot-team/Muse-animated-short-film，2026-12-21 静态审计后安装） |
+| [stickman-video-director](skills/stickman-video-director/SKILL.md) | 火柴人视频导演：20 种画风、模型引擎分镜提示词（第三方 kaomei/stickman-video-director，MIT，2026-12-21 静态审计后仅装文本，代码引擎脚本与 API 推广文件未装，见其 INSTALL-NOTE.md） |
 
 ## 使用约定
 
