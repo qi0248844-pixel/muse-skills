@@ -26,6 +26,8 @@
 
 | [ffmpeg_video_post](skills/ffmpeg_video_post/SKILL.md) | FFmpeg 视频后期：probe→dry-run→执行→验证→抽帧检查、9:16/字幕/响度配方（流程摘自 kajisho5/ffmpeg-skill，MIT，2026-12-24 审计后改写安装，原包未装） |
 | [web_design_checklist](skills/web_design_checklist/SKILL.md) | 网页设计检查清单：设计系统四件套+交付前优先级检查，针对闲鱼定制网页（清单摘自 nextlevelbuilder/ui-ux-pro-max 主技能，MIT，2026-12-24 审计后改写安装，原包/子技能未装） |
+| [muse-xkit](skills/muse-xkit/SKILL.md) | 免登录读 X：帖子/评论/时间线/搜索/趋势（第三方 Jonnyhlkw/muse-xkit v3.0.1，2026-12-24 用户知情同意后静态审计安装；Keenable 只是其内一条搜索腿、默认关，Tavily 免 Key 默认开，付费腿保持关，见其 INSTALL-NOTE.md） |
+| [x_post_fetch](skills/x_post_fetch/SKILL.md) | 读单个 X 链接全文/整串/回复（第三方 nyanshiba/muse-tan，2026-12-24 审计安装；依赖连接器 [custom.x_thread](connectors/custom.x_thread/CONNECTOR.md)，须一并装到 custom-connectors） |
 
 ## 使用约定
 
