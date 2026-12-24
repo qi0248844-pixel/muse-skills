@@ -24,6 +24,9 @@
 | [muse-animated-short-film](skills/muse-animated-short-film/SKILL.md) | 动画短片八阶段流水线：角色表→故事圣经→关键帧→逐段生成→配音→成片（第三方 sonlovinbot-team/Muse-animated-short-film，2026-12-21 静态审计后安装） |
 | [stickman-video-director](skills/stickman-video-director/SKILL.md) | 火柴人视频导演：20 种画风、模型引擎分镜提示词（第三方 kaomei/stickman-video-director，MIT，2026-12-21 静态审计后仅装文本，代码引擎脚本与 API 推广文件未装，见其 INSTALL-NOTE.md） |
 
+| [ffmpeg_video_post](skills/ffmpeg_video_post/SKILL.md) | FFmpeg 视频后期：probe→dry-run→执行→验证→抽帧检查、9:16/字幕/响度配方（流程摘自 kajisho5/ffmpeg-skill，MIT，2026-12-24 审计后改写安装，原包未装） |
+| [web_design_checklist](skills/web_design_checklist/SKILL.md) | 网页设计检查清单：设计系统四件套+交付前优先级检查，针对闲鱼定制网页（清单摘自 nextlevelbuilder/ui-ux-pro-max 主技能，MIT，2026-12-24 审计后改写安装，原包/子技能未装） |
+
 ## 使用约定
 
 - 新任务开始时，先按关键词检索本仓库的技能索引和 SKILL.md，有现成的就按它做。
